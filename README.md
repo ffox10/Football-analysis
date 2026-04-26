@@ -13,7 +13,7 @@ U okviru ovog rada korištena je relacijska baza podataka koja obuhvata detaljne
 ## Vizualizacija
 
 ### 1
-<img width="1086" height="725" alt="image" src="https://github.com/user-attachments/assets/a1b3342f-09dd-4134-81ca-3f8b817e3c56" />
+<img width="1272" height="714" alt="image" src="https://github.com/user-attachments/assets/8118fbdb-9fe2-4e43-b33e-6b3bca670900" />
 
 Na početku izvještaja prikazane su osnovne agregirane metrike koje pružaju pregled opsega i sadržaja analizirane baze podataka. Ove vrijednosti predstavljaju ključne indikatore koji omogućuju brz uvid u osnovne informacije  podataka sa kojima raspolažemo. 
 

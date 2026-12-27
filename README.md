@@ -10,27 +10,67 @@ U okviru ovog rada korištena je relacijska baza podataka koja obuhvata detaljne
 
 <img width="1219" height="752" alt="image" src="https://github.com/user-attachments/assets/c4348522-4648-4217-9ad4-f1d1bce76143" />
 
-## Vizualizacija
+## Visualsation
+### Football Performance Overview
 
-<img width="1272" height="714" alt="image" src="https://github.com/user-attachments/assets/8118fbdb-9fe2-4e43-b33e-6b3bca670900" />
+<img width="1322" height="755" alt="image" src="https://github.com/user-attachments/assets/8ed62ffe-8ca8-4750-95d3-d2407eeac064" />
 
-Na početku izvještaja prikazane su osnovne agregirane metrike koje pružaju pregled opsega i sadržaja analizirane baze podataka. Ove vrijednosti predstavljaju ključne indikatore koji omogućuju brz uvid u osnovne informacije  podataka sa kojima raspolažemo. 
+This interactive Power BI dashboard provides a comprehensive overview of football performance across Europe's top five leagues at the league, team, and player levels.
 
-Unutar izvještaja imamo tabelu koja prikazuje agregirane timske statistike za odabrane fudbalske klubove iz više liga. Svaki red predstavlja jedan klub, dok kolone prikazuju zbirne podatke za sve utakmice koje je taj klub odigrao. To nam iz koje lige klubovi dolaze te broj utakmica koji su odigrali, pored toga pokazuje i ključne metrike poput postignutih golova, dobijenih kartona te ostavrenih rezultata. Na osnovu ove tabele moguće je porediti klubove po količini golova koji postižu ili temperament jednog tima.
+Key Performance Indicators (KPIs)
+The dashboard presents the key aggregated metrics of the dataset:
+- 12,680 matches
+- 7,659 players
+- 146 teams
+- 34,741 goals
+- 5 football leagues
 
-Sljedeća tabela prikazuje agregirane individualne statistike fudbalera iz baze podataka, a može se koristiti za detaljnu analizu učinka igrača za veći broj utakmica. 
-Na osnovu ove tablele moguće je vidjeti i porediti igrače po broju golova, asistencija, odigranih utakmica i minuta, kljucnih paseva te discipline igrača na osovu njegovih kartona. Također moguće je i vidjeti efikasnot igrača po broju golova, asistencije, kartona po utakmici i odigranim minutama.
+Team Performance Analysis
+The team-level table presents aggregated statistics for football clubs, including matches played, goals scored, and disciplinary records. It enables comparisons of offensive performance and team discipline across clubs and leagues.
 
-Naredna tabela prikazuje zbirne statistike po ligama (Serie A, Premier League, La Liga, Ligue 1, Bundesliga) i koristi se za poređenje takmičenja na osnovu nekoliko ključnih varijabli.
-Na osnovu ove tablele moguće je vidjeti u kojoj ligi se najvise zabijaju golovi, koja liga odigra najveći broj utakmica te prema faulovima i kartonima moguće je vidjeti koja liga preferira agresivniji stil igre. 
+Player Performance Analysis
+The player-level table provides detailed individual statistics, including appearances, minutes played, goals, assists, key passes, and disciplinary indicators. These metrics support player comparison and provide a foundation for evaluating individual performance and efficiency.
+
+League Performance Analysis
+The league-level table enables comparisons between Europe's top five football leagues based on matches played, goals scored, fouls, and disciplinary records.
+
+Analytical Value
+This dashboard supports:
+- Comparison of offensive performance across players, teams, and leagues.
+- Evaluation of individual player contributions.
+- Identification of disciplinary patterns.
+- Exploration of performance differences across seasons and competitions.
+- Data-driven player scouting and football performance analysis.
+Interactive filters allow users to explore the dataset by season, team, league, and match outcome.
 
 
 
-### 2
-<img width="1074" height="607" alt="image" src="https://github.com/user-attachments/assets/772d2939-1ece-43ac-bcc6-d9352ad1a760" />
+### 2 Shot Location and Expected Goals (xG) Analysis
+<img width="1239" height="701" alt="image" src="https://github.com/user-attachments/assets/74c3b724-f728-4d51-a8a0-db24ba8fb60a" />
 
-### 3
-<img width="1074" height="608" alt="image" src="https://github.com/user-attachments/assets/3760f3c3-8f41-4493-9308-1e48c77b71e2" />
+Shot Location and Expected Goals (xG) Analysis
+This interactive Power BI dashboard enables spatial analysis of shot locations and comparison of expected goals (xG) with actual goals across Europe's top five football leagues.
+
+The scatter plot visualizes shot locations and outcomes across leagues, seasons, and individual players, identifying dangerous goal-scoring zones based on successful shots.
+
+The bottom chart compares expected goals (xG) and actual goals across leagues and seasons, providing insights into finishing efficiency and deviations from expected outcomes.
+
+This analysis supports:
+- Identification of dangerous goal-scoring zones and shooting patterns.
+- Evaluation of attacking performance and finishing efficiency.
+- Comparison of shooting patterns and goal-scoring zones across leagues and players.
+  
+
+### 3 Positional Performance and Home Match Analysis
+<img width="1239" height="696" alt="image" src="https://github.com/user-attachments/assets/432e508b-428f-46b4-ae18-9f4e3c4c3798" />
+
+This dashboard provides insights into offensive contributions, including goals and assists across different playing positions, as well as team performance in home matches.
+
+This analysis provides insights into:
+- Which playing positions score the most goals.
+- Which playing positions provide the most assists.
+- How teams perform on home ground in terms of match outcomes.
+- How match statistics vary depending on the outcome (win, draw, or loss).
 
 
 

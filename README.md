@@ -1,10 +1,10 @@
 # Football-analysis (Power BI)
 
-## Pregled
+## Overview
 
 This project aims to display soccer metrics from the world's top five leagues. Through visualization, it seeks to provide a clear and simple historical overview of soccer statistics that can inform and help identify patterns in current analyses.
 
-## Baza podataka
+## Database
 
 This paper uses a relational database that contains detailed data on soccer matches, teams, players, and their performances from 2014 to 2020. The database consists of seven interconnected tables: players, appearances, leagues, teams, games, teamstats, and shots. Each table records specific aspects of matches and performances, enabling complex analyses at both the individual and team levels.
 

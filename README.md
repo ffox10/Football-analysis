@@ -2,11 +2,11 @@
 
 ## Pregled
 
-Ovaj projekat ima za cilj da u prikaže fudbalske metrike u pet najboljih liga svijeta. Kroz vizualizaciju nastoji se postići pregledan i jednostavan historijski prikaz fudbalskih statistika koji mogu sluziti za informisanje i pronalaženje obrazaca kod sadašnjih analiza.
+This project aims to display soccer metrics from the world's top five leagues. Through visualization, it seeks to provide a clear and simple historical overview of soccer statistics that can inform and help identify patterns in current analyses.
 
 ## Baza podataka
 
-U okviru ovog rada korištena je relacijska baza podataka koja obuhvata detaljne podatke o fudbalskim utakmicama, timovima, igračima i njihovim učincima od 2014 – 2020 godine. Baza se sastoji od sedam međusobno povezanih tabela: players, appearances, leagues, teams, games, teamstats, shots. Svaka od tabela bilježi specifične aspekte utakmica i performansi, omogućujući složene analize na individualnom i timskom nivou.
+This paper uses a relational database that contains detailed data on soccer matches, teams, players, and their performances from 2014 to 2020. The database consists of seven interconnected tables: players, appearances, leagues, teams, games, teamstats, and shots. Each table records specific aspects of matches and performances, enabling complex analyses at both the individual and team levels.
 
 <img width="1219" height="752" alt="image" src="https://github.com/user-attachments/assets/c4348522-4648-4217-9ad4-f1d1bce76143" />
 
